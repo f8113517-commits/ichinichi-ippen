@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>一日一篇｜日文閱讀</title>
+<meta name="description" content="每天一篇 N5～N3 日文短文，點字看字彙與文法。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d2530" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="一日一篇">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/">一日一篇</a>
+  <nav>
+    <a href="#/" data-nav="today">今天</a>
+    <a href="#/past" data-nav="past">過往文章</a>
+    <a href="#/words" data-nav="words">單字本</a>
+  </nav>
+</header>
+<main id="main"></main>
+<aside id="detail" aria-live="polite" hidden></aside>
+
+<script>const ARTICLES = []; const addArticle = a => ARTICLES.push(a);</script>
+<script src="data/grammar.js"></script>
+<!-- 新文章加在這裡，順序就是每天出現的順序 -->
+<script src="data/articles/001-n5-sunday-park.js"></script>
+<script src="data/articles/002-n4-lost-umbrella.js"></script>
+<script src="data/articles/003-n3-night-bakery.js"></script>
+<script src="data/articles/004-n5-station-restaurant.js"></script>
+<script src="data/articles/005-n4-first-onsen.js"></script>
+<script src="data/articles/006-n3-vending-machines.js"></script>
+<script src="data/articles/007-n5-my-room.js"></script>
+<script src="data/articles/008-n4-garbage-day.js"></script>
+<script src="data/articles/009-n3-keigo.js"></script>
+<script src="data/articles/010-n5-kyoto-trip.js"></script>
+<script src="data/articles/011-n4-last-stop.js"></script>
+<script src="data/articles/012-n3-without-phone.js"></script>
+<script src="data/articles/013-n5-my-day.js"></script>
+<script src="data/articles/014-n4-job-interview.js"></script>
+<script src="data/articles/015-n3-dialects.js"></script>
+<script src="data/articles/016-n5-supermarket.js"></script>
+<script src="data/articles/017-n4-lunch-box.js"></script>
+<script src="data/articles/018-n3-mount-fuji.js"></script>
+<script src="data/articles/019-n5-four-seasons.js"></script>
+<script src="data/articles/020-n4-hospital.js"></script>
+<script src="data/articles/021-n3-remote-work.js"></script>
+<script src="data/articles/022-n5-birthday-party.js"></script>
+<script src="data/articles/023-n4-fireworks.js"></script>
+<script src="data/articles/024-n3-village-festival.js"></script>
+<script src="data/articles/025-n5-library.js"></script>
+<script src="data/articles/026-n4-stray-cat.js"></script>
+<script src="data/articles/027-n3-miso-soup.js"></script>
+<script src="data/articles/028-n5-family-photo.js"></script>
+<script src="data/articles/029-n4-moving.js"></script>
+<script src="data/articles/030-n3-keep-going.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
